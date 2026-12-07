@@ -1,59 +1,119 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/index.html</loc>
+    <lastmod>2026-12-07T01:25:15.687Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2026/tian-zhao/index.html</loc>
+    <lastmod>2026-12-07T01:26:40.308Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2026/ruibiao-zhu/index.html</loc>
+    <lastmod>2026-12-07T01:25:04.567Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2026/mbam-itumo/index.html</loc>
+    <lastmod>2026-12-07T01:25:03.691Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2026/lauren-mcfarlane/index.html</loc>
+    <lastmod>2026-12-07T01:25:04.447Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2026/index.html</loc>
+    <lastmod>2026-12-07T01:25:15.444Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2026/ashis-talukder/index.html</loc>
+    <lastmod>2026-12-07T01:25:04.083Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2025/zac-doan/index.html</loc>
+    <lastmod>2025-11-03T00:48:44.481Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2025/radhwan-al-zidan/index.html</loc>
+    <lastmod>2025-11-03T00:45:06.381Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2025/index.html</loc>
+    <lastmod>2026-12-07T01:08:59.299Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2025/geun-yun/index.html</loc>
+    <lastmod>2025-11-03T00:33:58.445Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2025/ashley-barnes/index.html</loc>
+    <lastmod>2025-11-03T00:17:25.036Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2024/bonnie-martin-stuart/index.html</loc>
+    <lastmod>2025-02-22T07:33:28.000Z</lastmod>
+  </url>
+  <url>
     <loc>https://anuopensci.github.io/SSN-datavis/competition/2024/alex-harrison/index.html</loc>
     <lastmod>2025-02-22T06:40:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/about.html</loc>
+    <lastmod>2025-09-06T23:41:22.012Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition.html</loc>
+    <lastmod>2026-12-07T01:08:59.529Z</lastmod>
   </url>
   <url>
     <loc>https://anuopensci.github.io/SSN-datavis/competition/2024/alice-kennard/index.html</loc>
     <lastmod>2025-02-22T07:33:28.000Z</lastmod>
   </url>
   <url>
-    <loc>https://anuopensci.github.io/SSN-datavis/competition/2025/iko-ojo-simon/index.html</loc>
-    <lastmod>2025-11-03T00:37:49.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anuopensci.github.io/SSN-datavis/competition/2025/ashley-barnes/index.html</loc>
-    <lastmod>2025-11-03T00:17:25.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anuopensci.github.io/SSN-datavis/competition/2025/tao-ye/index.html</loc>
-    <lastmod>2025-11-03T00:46:44.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anuopensci.github.io/SSN-datavis/competition/2025/zac-doan/index.html</loc>
-    <lastmod>2025-11-03T00:48:44.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anuopensci.github.io/SSN-datavis/index.html</loc>
-    <lastmod>2026-08-06T09:40:26.806Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anuopensci.github.io/SSN-datavis/entries.html</loc>
-    <lastmod>2025-11-03T00:23:50.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anuopensci.github.io/SSN-datavis/about.html</loc>
-    <lastmod>2025-09-06T23:41:22.000Z</lastmod>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2024/index.html</loc>
+    <lastmod>2026-12-07T01:08:59.416Z</lastmod>
   </url>
   <url>
     <loc>https://anuopensci.github.io/SSN-datavis/competition/2025/claudia-avila/index.html</loc>
-    <lastmod>2025-11-03T00:28:24.000Z</lastmod>
+    <lastmod>2025-11-03T00:28:24.667Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2025/iko-ojo-simon/index.html</loc>
+    <lastmod>2025-11-03T00:37:49.525Z</lastmod>
   </url>
   <url>
     <loc>https://anuopensci.github.io/SSN-datavis/competition/2025/olivia-young/index.html</loc>
-    <lastmod>2025-11-03T00:41:15.000Z</lastmod>
+    <lastmod>2025-11-03T00:41:15.450Z</lastmod>
   </url>
   <url>
-    <loc>https://anuopensci.github.io/SSN-datavis/competition/2025/geun-yun/index.html</loc>
-    <lastmod>2025-11-03T00:33:58.000Z</lastmod>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2025/tao-ye/index.html</loc>
+    <lastmod>2025-11-03T00:46:44.081Z</lastmod>
   </url>
   <url>
-    <loc>https://anuopensci.github.io/SSN-datavis/competition/2025/radhwan-al-zidan/index.html</loc>
-    <lastmod>2025-11-03T00:44:46.000Z</lastmod>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2026/april-jiaxin-li/index.html</loc>
+    <lastmod>2026-12-07T01:25:03.963Z</lastmod>
   </url>
   <url>
-    <loc>https://anuopensci.github.io/SSN-datavis/competition/2024/bonnie-martin-stuart/index.html</loc>
-    <lastmod>2025-02-22T07:33:28.000Z</lastmod>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2026/guy-archibald/index.html</loc>
+    <lastmod>2026-12-07T01:25:04.208Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2026/kyar-hsing-ma/index.html</loc>
+    <lastmod>2026-12-07T01:25:04.326Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2026/lihua-yang/index.html</loc>
+    <lastmod>2026-12-07T01:25:03.558Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2026/piumi-perera/index.html</loc>
+    <lastmod>2026-12-07T01:26:40.311Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/competition/2026/shauna-winram/index.html</loc>
+    <lastmod>2026-12-07T01:25:04.690Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anuopensci.github.io/SSN-datavis/entries.html</loc>
+    <lastmod>2026-12-07T01:09:08.841Z</lastmod>
   </url>
 </urlset>
