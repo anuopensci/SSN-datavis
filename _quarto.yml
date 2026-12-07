@@ -1,5 +1,16 @@
 project:
   type: website
+  # Keep the private scores folder out of the published site.
+  render:
+    - "*.qmd"
+    - "*.md"
+    - "!scores/"
+  # Makes small thumbnails and web-sized photos so pages load quickly.
+  pre-render: assets/make-thumbs.R
+  resources:
+    - assets/fonts/*.woff2
+    - assets/thumbs/*.webp
+    - assets/thumbs/*/*.webp
 
 website:
   title: "SSN Data Vis"
@@ -7,15 +18,13 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - competition.qmd
       - entries.qmd
       - about.qmd
 margin-header: |
   ![](/images/ANU_Primary_Horizontal_GoldBlack.png)
 format:
   html:
-    theme: cosmo
+    theme: [default, assets/theme.scss]
     css: assets/styles.css
     toc: true
-
-
-

@@ -1,0 +1,8 @@
+---
+title: "Competition"
+listing:
+  contents: "competition/*/index.qmd"
+  type: custom
+  template: assets/year-list.ejs
+  sort: "title desc"
+---

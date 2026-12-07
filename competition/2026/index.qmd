@@ -1,0 +1,6 @@
+---
+title: "2026 Competition"
+summary: "Now open. Entries accepted until 31 October 2026."
+---
+
+{{< include _details.qmd >}}

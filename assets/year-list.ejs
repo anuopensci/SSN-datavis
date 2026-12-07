@@ -1,0 +1,29 @@
+<%
+// One row per competition year, newest first: title, summary and a photo.
+// Each year page sets `summary:` and (optionally) `image:` in its front matter.
+// Uses the thumbnail made by assets/make-thumbs.R and falls back to the
+// full-size image if a thumbnail has not been made yet.
+const thumbFor = (item) => {
+  const m = String(item.path || "").match(/competition\/([^/]+)\/index\.[a-z]+$/);
+  return m ? `/assets/thumbs/${m[1]}.webp` : null;
+};
+%>
+```{=html}
+<div class="list year-list">
+<% for (const item of items) {
+  const thumb = item.image ? thumbFor(item) : null;
+%>
+<div class="year-item" <%= metadataAttrs(item) %>>
+<a href="<%- item.path %>" class="year-link">
+<div class="year-text">
+<h3 class="no-anchor listing-title year-title"><%= item.title %></h3>
+<% if (item.summary) { %><p class="year-summary"><%= item.summary %></p><% } %>
+</div>
+<% if (item.image) { %>
+<img class="year-image" src="<%- thumb || item.image %>" alt="" loading="lazy" decoding="async"<% if (thumb) { %> onerror="this.onerror=null;this.src='<%- item.image %>'"<% } %>>
+<% } %>
+</a>
+</div>
+<% } %>
+</div>
+```

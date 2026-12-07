@@ -1,9 +1,12 @@
 ---
 title: "Entries"
+html-math-method: plain
 listing:
-  - contents: "competition/"
-    type: grid
-    grid-columns: 2
+  - contents: "competition/*/*/index.qmd"
+    type: custom
+    template: assets/entry-grid.ejs
+    template-params:
+      show-year: true
     categories: true
     sort: "date desc"
 ---

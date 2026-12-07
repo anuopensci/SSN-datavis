@@ -1,0 +1,36 @@
+<%
+// Grid of competition entries, drawn as figure panels on a pair of axes.
+// Uses the small thumbnails made by assets/make-thumbs.R and falls back to
+// the entry's full-size image if a thumbnail has not been made yet.
+// template-params: show-year (true/false) adds the competition year.
+const params = templateParams || {};
+const thumbFor = (item) => {
+  const m = (item.path || "").match(/^(.*?)competition\/([^/]+)\/([^/]+)\//);
+  return m ? `${m[1]}assets/thumbs/${m[2]}/${m[3]}.webp` : null;
+};
+const plain = (html) => String(html ?? "").replace(/<[^>]*>/g, "").trim();
+%>
+```{=html}
+<div class="list entry-grid">
+<% for (const item of items) {
+  const thumb = thumbFor(item);
+  const title = plain(item.title);
+  const author = plain(item.author);
+  const meta = [];
+  if (author && !title.includes(author)) meta.push(author);
+  if (params["show-year"] && item.categories) meta.push(item.categories[0]);
+%>
+<div class="entry-item" <%= metadataAttrs(item) %>>
+<a href="<%- item.path %>" class="entry-link">
+<div class="entry-figure">
+<% if (item.image) { %>
+<img src="<%- thumb || item.image %>" alt="<%= item['image-alt'] || ('Figure from ' + title) %>" loading="lazy" decoding="async"<% if (thumb) { %> onerror="this.onerror=null;this.src='<%- item.image %>'"<% } %>>
+<% } %>
+</div>
+<h3 class="no-anchor entry-title listing-title"><%= title %></h3>
+<% if (meta.length) { %><p class="entry-meta"><%= meta.join(", ") %></p><% } %>
+</a>
+</div>
+<% } %>
+</div>
+```

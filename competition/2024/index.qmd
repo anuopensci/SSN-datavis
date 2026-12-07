@@ -1,0 +1,19 @@
+---
+title: "2024 Competition"
+summary: "Winner: Alice Kennard."
+image: "../../images/web/2024/IMG_5662_nice.webp"
+html-math-method: plain
+listing:
+  - id: entries-2024
+    contents: "*/index.qmd"
+    type: custom
+    template: ../../assets/entry-grid.ejs
+---
+
+{{< include _details.qmd >}}
+
+## Entries
+
+::: {#entries-2024}
+
+:::

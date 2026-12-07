@@ -1,0 +1,19 @@
+---
+title: "2025 Competition"
+summary: "Winner: Claudia Avila. Runner-up: Ashley Barnes."
+image: "../../images/web/2025/Data Viz lunch 03.webp"
+html-math-method: plain
+listing:
+  - id: entries-2025
+    contents: "*/index.qmd"
+    type: custom
+    template: ../../assets/entry-grid.ejs
+---
+
+{{< include _details.qmd >}}
+
+## Entries
+
+::: {#entries-2025}
+
+:::

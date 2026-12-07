@@ -1,0 +1,18 @@
+The judges for the competition were:
+
+- Professor [Michael Martin](https://researchportalplus.anu.edu.au/en/persons/michael-martin),
+- Professor [Mitchell Whitelaw](https://researchportalplus.anu.edu.au/en/persons/mitchell-whitelaw) and
+- Dr [Luca Maestrini](https://researchportalplus.anu.edu.au/en/persons/luca-maestrini).
+
+🏆 **Winner**: [Alice Kennard](/competition/2024/alice-kennard/index.qmd) received a $50 voucher
+
+::: {layout-ncol=2 .photo-grid}
+
+![Alice Kennard with Professor Alice Richardson](/images/web/2024/IMG_5662_nice.webp){.lightbox group="c2024"}
+
+![Bonnie Martin-Stuart with Professor Alice Richardson](/images/web/2024/IMG_3050.webp){.lightbox group="c2024"}
+
+![Bonnie Martin-Stuart](/images/web/2024/IMG_3052.webp){.lightbox group="c2024"}
+
+![Alice Kennard](/images/web/2024/IMG_5675_nice.webp){.lightbox group="c2024"}
+:::

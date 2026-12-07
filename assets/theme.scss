@@ -1,0 +1,36 @@
+/*-- scss:defaults --*/
+
+// Palette: ANU black and gold. Gold is kept for accents (active states and
+// link underlines); headings and links stay black.
+$ink: #000000;
+$gold: #BE830E;
+$gold-wash: #F5EDDE;
+$muted: #5E5E5E;
+$grid: #E4E4E4;
+
+$primary: $gold;
+$body-color: $ink;
+$body-bg: #ffffff;
+$text-muted: $muted;
+$link-color: $ink;
+$headings-color: $ink;
+
+// Type: system fonts for reading (nothing to download) and a condensed
+// face, as used in editorial charts, for titles and chart labels.
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$headings-font-family: "Barlow Condensed", "Avenir Next Condensed", "Arial Narrow", sans-serif;
+$headings-font-weight: 600;
+$headings-line-height: 1.1;
+// Base size grows with the screen: 18px on phones up to 20px on desktops.
+// Everything else is sized in rem, so it scales with this.
+$font-size-root: clamp(18px, 16px + 0.5vw, 20px);
+$line-height-base: 1.6;
+
+// Chrome
+$navbar-bg: #ffffff;
+$navbar-fg: $ink;
+$navbar-hl: $ink;
+$border-color: $grid;
+$border-radius: 0;
+$border-radius-sm: 0;
+$border-radius-lg: 0;

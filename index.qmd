@@ -2,46 +2,30 @@
 title: "Data Visualisation Competition"
 date: today
 subtitle: "By ANU Statistical Support Network"
-knitr: true
+language:
+  title-block-published: "Last updated"
+html-math-method: plain
 listing:
   - id: c2025
-    contents: "competition/2025/"
-    type: grid
-    grid-columns: 2
-    categories: false
+    contents: "competition/2025/*/index.qmd"
+    type: custom
+    template: assets/entry-grid.ejs
   - id: c2024
-    contents: "competition/2024/"
-    type: grid
-    grid-columns: 2
-    categories: false
+    contents: "competition/2024/*/index.qmd"
+    type: custom
+    template: assets/entry-grid.ejs
 ---
 
+<!-- Each year's details live in competition/<year>/_details.qmd and are
+     shared with that year's page under the Competition tab. -->
 
-## 2026 Competition 
+## 2026 Competition
 
-The 2026 Statistical Support Network Data Visualisation Competition is now open, with entries accepted until 31 October 2026.
+{{< include competition/2026/_details.qmd >}}
 
-The competition is open to any ANU student who has undertaken a research project at ANU, including students at Honours, Master’s and PhD level. Entrants do not need to have received statistical advice, although it might make a difference!
+## 2025 Competition
 
-Entries should include a graph related to your research, accompanied by no more than 300 words explaining the graph’s context and the information it conveys. If the graph was produced using R, Python or another coding language, please also include the minimally required data and code to reproduce the plot.
-
-Email your entry to [ssn@anu.edu.au](mailto:ssn@anu.edu.au) by **31 October 2026**.
-
-## 2025 Competition 
-
-
-{{< fa solid gavel >}} The judges for the competition were:
-
-- Dr [Priya Dev](https://researchportalplus.anu.edu.au/en/persons/priya-dev/), 
-- Professor [Mitchell Whitelaw](https://researchportalplus.anu.edu.au/en/persons/mitchell-whitelaw) and 
-- Dr [Luca Maestrini](https://researchportalplus.anu.edu.au/en/persons/luca-maestrini).
-
-🥇 **Winner**: Claudia Avila ($200)  
-🥈 **Runner-up**: Ashley Barnes ($100)
-
-![Judges, organisers and entrants gather for lunch after the competition results in 2025](/images/2025/Data Viz lunch 03.jpg){.lightbox group="c2025"} 
-
-
+{{< include competition/2025/_details.qmd >}}
 
 ::: {#c2025}
 
@@ -49,37 +33,8 @@ Email your entry to [ssn@anu.edu.au](mailto:ssn@anu.edu.au) by **31 October 2026
 
 ## 2024 Competition
 
-{{< fa solid gavel >}} The judges for the competition were:
-
-- Professor [Michael Martin](https://researchportalplus.anu.edu.au/en/persons/michael-martin), 
-- Professor [Mitchell Whitelaw](https://researchportalplus.anu.edu.au/en/persons/mitchell-whitelaw) and 
-- Dr [Luca Maestrini](https://researchportalplus.anu.edu.au/en/persons/luca-maestrini).
-
-🏆 **Winner**: [Alice Kennard](competition/2024/alice-kennard/) received a $50 voucher
-
-```{css, echo = FALSE}
-.lightbox {
-  margin: 5px;
-}
-```
-
-
-::: {layout-ncol=2}
-
-
-
-![Alice Kennard with Professor Alice Richardson](/images/2024/IMG_5662_nice.jpg){.lightbox group="c2024"} 
-
-![Bonnie Martin-Stuart with Professor Alice Richardson](/images/2024/IMG_3050.JPG){.lightbox group="c2024"}
-
-![Bonnie Martin-Stuart](/images/2024/IMG_3052.JPG){.lightbox group="c2024"}
-
-![Alice Kennard](/images/2024/IMG_5675_nice.jpg){.lightbox group="c2024"}
-:::
-
----
+{{< include competition/2024/_details.qmd >}}
 
 ::: {#c2024}
-
 
 :::

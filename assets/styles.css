@@ -1,1 +1,245 @@
-/* css styles */
+/* SSN Data Vis
+   Rules on the page are drawn like axes and gridlines, with gold as the
+   accent. Colour and type variables also live in theme.scss. */
+
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/barlow-condensed-500.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/barlow-condensed-600.woff2") format("woff2");
+}
+
+:root {
+  --ink: #000;
+  --gold: #BE830E;
+  --gold-wash: #F5EDDE;
+  --muted: #5E5E5E;
+  --grid: #E4E4E4;
+  --condensed: "Barlow Condensed", "Avenir Next Condensed", "Arial Narrow", sans-serif;
+}
+
+/* ---------- Navigation ---------- */
+
+.navbar {
+  border-bottom: 1px solid var(--grid);
+}
+
+.navbar .navbar-title {
+  font-family: var(--condensed);
+  font-weight: 600;
+  font-size: 1.45rem;
+  letter-spacing: 0.01em;
+}
+
+.navbar .nav-link {
+  font-family: var(--condensed);
+  font-weight: 500;
+  font-size: 1.15rem;
+}
+
+/* The current page is marked with a short gold bar, like a highlighted bar
+   in a bar chart. */
+.navbar .nav-link.active {
+  box-shadow: inset 0 -3px 0 var(--gold);
+}
+
+/* ---------- Text ---------- */
+
+/* Links are black with a gold underline. Links that wrap other things
+   (entry panels, photos, category badges) switch the underline off. */
+#quarto-document-content a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+#quarto-document-content a:hover {
+  text-decoration-color: var(--ink);
+}
+
+#quarto-document-content .anchorjs-link,
+#quarto-document-content .lightbox,
+#quarto-document-content .quarto-category a {
+  text-decoration: none;
+}
+
+/* Section headings sit on a rule, like a panel in a small-multiples chart. */
+#quarto-document-content h2 {
+  border-bottom: 0;
+  border-top: 1px solid var(--ink);
+  padding-top: 0.55rem;
+  margin-top: 3.5rem;
+  margin-bottom: 1.25rem;
+}
+
+figcaption,
+.figure-caption {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Table of contents and category filters */
+#TOC .toc-actions,
+#toc-title,
+.quarto-listing-category-title {
+  font-family: var(--condensed);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
+.quarto-listing-category .category {
+  font-family: var(--condensed);
+  font-size: 1.05rem;
+}
+
+.quarto-listing-category .category.active {
+  font-weight: 600;
+  box-shadow: inset 3px 0 0 var(--gold);
+  padding-left: 0.5rem;
+}
+
+/* Photos in a grid */
+.photo-grid .quarto-figure {
+  margin: 0.25rem;
+}
+
+/* ---------- Entry grid ---------- */
+
+.entry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 2.25rem 2rem;
+  margin: 2rem 0 1rem;
+}
+
+#quarto-document-content .entry-link {
+  display: block;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+/* Each figure sits on its own pair of axes. */
+.entry-figure {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  border-left: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  background: #fff;
+  transition: background-color 0.15s ease;
+}
+
+/* The whole figure is shown, never cropped. */
+.entry-figure img {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  bottom: 0.6rem;
+  left: 0.9rem;
+  width: calc(100% - 1.5rem);
+  height: calc(100% - 1.2rem);
+  object-fit: contain;
+}
+
+.entry-link:hover .entry-figure,
+.entry-link:focus-visible .entry-figure {
+  background: var(--gold-wash);
+}
+
+.entry-link:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+
+#quarto-document-content .entry-title {
+  margin: 0.8rem 0 0.2rem;
+  padding: 0;
+  border: 0;
+  font-size: 1.3rem;
+  line-height: 1.15;
+}
+
+.entry-link:hover .entry-title {
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.entry-meta {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* ---------- Competition years ---------- */
+
+.year-list {
+  margin: 1.5rem 0 2rem;
+  border-bottom: 1px solid var(--ink);
+}
+
+.year-item {
+  border-top: 1px solid var(--ink);
+}
+
+#quarto-document-content .year-link {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+#quarto-document-content .year-title {
+  margin: 0 0 0.3rem;
+  padding: 0;
+  border: 0;
+  font-size: 1.6rem;
+}
+
+.year-summary {
+  margin: 0;
+  color: var(--muted);
+}
+
+.year-image {
+  width: 11rem;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.year-link:hover .year-title {
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.year-link:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+
+@media (max-width: 575.98px) {
+  #quarto-document-content .year-link {
+    gap: 1rem;
+  }
+
+  .year-image {
+    width: 6.5rem;
+  }
+}
