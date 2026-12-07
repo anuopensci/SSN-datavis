@@ -29,7 +29,9 @@ needs_update <- function(src, dest) {
 
 shrink <- function(src, dest, geometry, quality) {
   dir.create(dirname(dest), recursive = TRUE, showWarnings = FALSE)
-  img <- magick::image_read(src)[1] # first frame only for animated GIFs
+  # Read only the first frame: decoding every frame of a large animated GIF
+  # can take gigabytes of memory.
+  img <- magick::image_read(paste0(src, "[0]"))
   img <- magick::image_orient(img) # respect camera rotation
   img <- magick::image_strip(img) # drop EXIF and other metadata
   img <- magick::image_resize(img, geometry)
