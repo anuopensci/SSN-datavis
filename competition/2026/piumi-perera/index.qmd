@@ -1,0 +1,20 @@
+---
+title: A Day in the Life of the Wind
+date: "2026-12-07"
+author: Piumi Perera
+image: preview.png
+categories:
+ - "2026"
+---
+
+![](Diurnal_Effect_Animation_Piumi.gif){fig-alt="Animation of the estimated daily cycle of prevailing wind direction in Broome for each month of the year, with moving markers showing the time of day."}
+
+This figure illustrates how prevailing wind direction changes throughout the day and across the year in Broome, Western Australia. Wind direction is naturally measured on a circle and exhibits both seasonal variation and systematic daily cycles. To characterise these patterns, wind directions were transformed onto the real line and analysed using a GAMLSS framework incorporating yearly, monthly and diurnal effects.
+
+Each trajectory represents the estimated daily cycle for a different month. The curves show the combined contribution of the fitted diurnal effects and month-specific diurnal interaction terms, allowing seasonal differences in daily wind behaviour and the strength of the daily cycle to be visualised through a single continuous path. Rather than displaying individual model coefficients, the figure provides a direct interpretation of how prevailing wind direction evolves over a typical 24-hour period. The moving markers indicate the progression of time throughout the day.
+
+Wind direction exhibits a clear diurnal cycle, transitioning from predominantly south-westerly directions during the early morning hours (approximately 5:00–10:00 am) towards more north-westerly directions during the afternoon and evening (approximately 5:00–9:00 pm), before gradually returning later in the day. This smooth daily rotation is evident throughout much of the year.
+
+The shape and strength of the daily cycle also vary substantially across months. The largest amplitudes occur during autumn and winter, particularly from April to August, where the trajectories exhibit the strongest directional transitions and greatest intra-day variation. In contrast, the summer months display comparatively flatter patterns, suggesting more stable wind behaviour throughout the day.
+
+By combining seasonal and daily variation in a single visualisation, the figure highlights how both time of day and season shape prevailing wind direction. The animation reveals the seasonal rhythm of the wind and demonstrates the importance of accounting for seasonal influences and daily cycles when characterising local wind behaviour.

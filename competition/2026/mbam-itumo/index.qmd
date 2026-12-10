@@ -1,0 +1,18 @@
+---
+title: "Seeing Drought Through Light: How Leaf Reflectance Reveals Moisture Stress in Two Australian Tree Species"
+date: "2026-12-07"
+author: Mbam Itumo
+image: SSN_DataVis_2026_Mbam_Itumo_Figure.png
+categories:
+ - "2026"
+---
+
+![Mean reflectance spectra (350 -2500 nm) for *Eucalyptus torquata* and *Corymbia maculata* under drought (brown) and control (green) treatments across all six sampling weeks. Panels represent Weeks 1, 2, 3, 4, 7 and 10 for each species. Solid lines show mean reflectance and shaded bands represent the 10^th^ - 90^th^ percentile range.](SSN_DataVis_2026_Mbam_Itumo_Figure.png)
+
+As droughts become more frequent and intense, detection of plant water stress is increasingly important for understanding vegetation responses and improving forest monitoring. Leaf reflectance offers a promising approach by revealing how plants interact with light across different wavelengths.
+
+This visualisation illustrates the progression of drought stress in two Australian tree species, *Eucalyptus torquata* and *Corymbia maculata*, over a ten-week experiment. Drought-treated plants were compared with watered controls. Each panel shows mean leaf reflectance across wavelengths from 350 to 2500 nm, with shaded bands representing the 10th - 90th percentile range. Green represents control plants, while brown represents drought-treated plants.
+
+The increasing separation between the two colours tells the story. During Weeks 1-3, spectral profiles largely overlap, indicating relatively small differences between treatments. By Week 4, drought-treated plants exhibit higher reflectance, with the separation becoming increasingly pronounced in Weeks 7 and 10. This divergence is particularly evident in *E. torquata*, suggesting potential interspecific differences in drought sensitivity or physiological responses, with *C. maculata* showing comparatively smaller spectral changes. Major differences occur across the near-infrared and shortwave-infrared regions, reflecting changes associated with leaf structure and water content. As drought progresses, declining leaf water content alters light absorption and the resulting spectral signatures.
+
+Beyond illustrating drought progression, the visualisation demonstrates the potential of hyperspectral measurements to capture drought-induced physiological changes that may not be readily visible. These spectral responses provide a foundation for potential multivariate models for early drought detection and vegetation monitoring, with applications in assessing drought-related wildfire risk and informing forest management.

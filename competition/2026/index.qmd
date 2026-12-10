@@ -1,6 +1,19 @@
 ---
 title: "2026 Competition"
-summary: "Now open. Entries accepted until 31 October 2026."
+summary: "Winner: Lihua Yang. Runners-up: Mbam Itumo and Piumi Perera."
+image: "lihua-yang/canberra_frost_heat.png"
+html-math-method: plain
+listing:
+  - id: entries-2026
+    contents: "*/index.qmd"
+    type: custom
+    template: ../../assets/entry-grid.ejs
 ---
 
 {{< include _details.qmd >}}
+
+## Entries
+
+::: {#entries-2026}
+
+:::

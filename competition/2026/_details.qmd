@@ -1,7 +1,22 @@
-The 2026 Statistical Support Network Data Visualisation Competition is now open, with entries accepted until 31 October 2026.
+The judges for the competition were:
 
-The competition is open to any ANU student who has undertaken a research project at ANU, including students at Honours, Master’s and PhD level. Entrants do not need to have received statistical advice, although it might make a difference!
+- Professor [Mitchell Whitelaw](https://researchportalplus.anu.edu.au/en/persons/mitchell-whitelaw) and
+- Dr [Luca Maestrini](https://researchportalplus.anu.edu.au/en/persons/luca-maestrini).
 
-Entries should include a graph related to your research, accompanied by no more than 300 words explaining the graph’s context and the information it conveys. If the graph was produced using R, Python or another coding language, please also include the minimally required data and code to reproduce the plot.
+🥇 **Winner**: [Lihua Yang](/competition/2026/lihua-yang/index.qmd) ($200)\
+🥈 **Runners-up**: [Mbam Itumo](/competition/2026/mbam-itumo/index.qmd) and [Piumi Perera](/competition/2026/piumi-perera/index.qmd) ($100 each)
 
-Email your entry to [ssn@anu.edu.au](mailto:ssn@anu.edu.au) by **31 October 2026**.
+::: {layout="[[27,27,46],[22,39,39]]" .photo-grid}
+
+![Runner-up Piumi Perera (right) with *A Day in the Life of the Wind*](/images/web/2026/IMG_5982.webp){.lightbox group="c2026"}
+
+![Piumi Perera is presented with the runner-up certificate](/images/web/2026/IMG_5986.webp){.lightbox group="c2026"}
+
+![Piumi Perera with the 2026 Second Place certificate](/images/web/2026/IMG_5998.webp){.lightbox group="c2026"}
+
+![Judges, organisers and entrants at lunch after the results](/images/web/2026/IMG_8587.webp){.lightbox group="c2026"}
+
+![A prize is presented over lunch](/images/web/2026/IMG_8591.webp){.lightbox group="c2026"}
+
+![Smiles all round as the prize is handed over](/images/web/2026/IMG_8592.webp){.lightbox group="c2026"}
+:::

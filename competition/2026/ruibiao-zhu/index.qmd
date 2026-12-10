@@ -1,0 +1,24 @@
+---
+title: Entry by Ruibiao Zhu
+date: "2026-12-07"
+author: Ruibiao Zhu
+image: IMG_DATA1564_sic_calculation.gif
+categories:
+ - "2026"
+---
+
+![](IMG_DATA1564_sic_calculation.gif){fig-alt="Animation stepping through the calculation of sea ice concentration for a Sentinel-2 scene, from the thirteen input images to an ice classification map and a local concentration map."}
+
+The visualisation explains the calculation of sea ice concentration for the Sentinel-2 scene, using its true-colour image (TCI) and twelve spectral-band images. The animation follows the processing steps for a single satellite observation.
+
+The opening view presents all thirteen inputs. The calculation then uses three bands: B03 (green), B08 (near infrared), and B11 (shortwave infrared). Green and near-infrared pixels are averaged onto the coarser B11 grid so that corresponding pixels can be compared.
+
+The Normalised Difference Snow Index is calculated as:
+
+NDSI = (B03 − B11) / (B03 + B11)
+
+Pixels are classified as ice when NDSI exceeds 0.4 and B08 exceeds 0.11, following the thresholds. The classification map shows ice in mint green and other valid pixels in navy. A local concentration map summarises the percentage of classified ice within blocks of 24 × 24 pixels, revealing spatial differences in ice coverage.
+
+The final scene concentration is 60.34%, calculated from 181,864 ice pixels divided by 301,401 valid pixels. This matches the dataset’s recorded value.
+
+The result is a threshold-based estimate. The default B08 threshold uses raw digital numbers and passes every valid pixel in this scene, so classification is determined by NDSI here. No automatic land or cloud mask is applied; thin ice, melt ponds, and other surface conditions may affect accuracy.

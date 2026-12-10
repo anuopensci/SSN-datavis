@@ -1,0 +1,22 @@
+---
+title: "Where the Lights Shine: Mapping Nighttime Light Intensity and Caesarean Section Hotspots in Bangladesh"
+date: "2026-12-07"
+author:
+  - name: Ashis Talukder
+    affiliations: National Centre for Epidemiology and Population Health, Australian National University
+image: Figure_Animated_Updated.gif
+categories:
+ - "2026"
+---
+
+![](Figure_Animated_Updated.gif){fig-alt="Animated three-panel map of Bangladesh districts showing nighttime light intensity, caesarean section hotspots, and where the two overlap."}
+
+Urbanisation can reshape healthcare access, socioeconomic conditions and maternal healthcare use. Although C-section prevalence often varies between urban and rural settings, its geographical distribution may also reflect differences in healthcare availability and use. This visualisation integrates satellite-derived nighttime light (NTL) data with spatial epidemiology to examine where high NTL intensity coincides with C-section hotspots across Bangladesh.
+
+C-section prevalence was estimated using data from the 2022 Bangladesh Demographic and Health Survey (BDHS). Satellite-derived NTL data were obtained from the Visible Infrared Imaging Radiometer Suite (VIIRS), provided by the Earth Observation Group at the Colorado School of Mines. The NTL raster was overlaid with Bangladesh’s administrative district boundaries to calculate mean radiance for each district. These estimates were grouped into five intensity categories, from the lowest to the highest. NTL intensity provides an indirect proxy for human activity and built-up development, rather than a direct measure of urbanisation.
+
+The three-panel map presents district-level NTL intensity, C-section hotspots and their spatial overlap. C-section hotspots were identified using the Getis–Ord Gi\* spatial statistic with permutation-based significance testing. Hot and very hot hotspots were distinguished using significance thresholds of *p* ≤ 0.05 and *p* ≤ 0.01, respectively.
+
+The third panel highlights districts where high NTL intensity coincides with statistically significant C-section hotspots. Dhaka, the capital city of Bangladesh, and neighbouring Narayanganj as well as Gazipur stand out as areas where the highest NTL intensity (radiance ≥ 2) overlaps with significant C-section hotspots (marked Teal colour in 3^rd^ figure). This geographical convergence identifies locations where intense human activity and high C-section prevalence occur together, providing a focus for investigating potential urbanisation-related patterns in maternal healthcare use.
+
+By combining satellite observations, household survey data and spatial statistics, this visualisation demonstrates how complementary data sources can reveal geographically concentrated patterns that may warrant further investigation. These overlaps indicate spatial coincidence, not causation, and do not establish that urbanisation increases C-section rates.

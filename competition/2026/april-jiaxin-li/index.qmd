@@ -1,0 +1,22 @@
+---
+title: "AI that speaks users' political values persuades most when political identification is strong"
+date: "2026-12-07"
+author: April Jiaxin Li
+image: study2_figure.png
+categories:
+ - "2026"
+---
+
+![](study2_figure.png){fig-alt="Two scatterplots of felt understanding against issue selling for participants with strong and moderate political identification, coloured by aligned or misaligned AI framing, with arrows showing the shift in group means."}
+
+This scatterplot shows how a large language model (LLM) can persuade workers by framing its recommendation in values that match their politics. The data come from Study 2 of our paper (Hirst et al., 2026, Scientific Reports), in which 800 liberal and conservative participants acted as product managers and discussed a kinetic battery idea with an AI assistant. The AI framed the same idea in either liberal or conservative moral values, aligning or misaligning with each participant's politics. Participants rated the AI's issue selling, i.e., how compellingly it made the case for the idea, and their felt understanding, i.e., how far they felt understood by the AI.
+
+Each dot is a participant, blue when the AI's framing was aligned with their politics and ochre when misaligned. Edge curves show each group's distribution; large points mark group means with 95% confidence intervals. The arrow runs from the misaligned to the aligned mean, its length showing the effect of aligned framing. The panels separate participants with strong political identification (very liberal or very conservative) from those with moderate identification.
+
+Three patterns stand out: i) dots fall along a diagonal, as people who felt understood also rated the AI's issue selling higher; ii) aligned framing moved participants up this diagonal; and iii) the shift was more than twice as large under strong political identification (issue selling +1.1 points) as under moderate identification (+0.5).
+
+This matters because LLMs are part of everyday work. Even for a politically neutral idea, an AI that speaks a user's moral language changes how the idea is judged and how much the user values the AI, i.e., it sells both the message and the messenger. Worryingly, those with the strongest political identification were most easily moved, so value-congruent framing at scale may deepen divides at work and in society.
+
+**Reference**
+
+Hirst, G., Johnson, W., Li, A. J., & Richter, A. W. (2026). Workers shift their views and pay more when AI chatbots pander to their values. *Scientific Reports*. <https://doi.org/10.1038/s41598-026-71409-1>

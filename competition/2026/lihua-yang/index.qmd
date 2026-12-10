@@ -1,0 +1,22 @@
+---
+title: Canberra is trading frosty mornings for scorching days
+date: "2026-12-07"
+author: Lihua Yang
+image: canberra_frost_heat.png
+categories:
+ - "2026"
+---
+
+![](canberra_frost_heat.png){fig-alt="Mirrored bar chart of hot days above zero and frost days below zero in Canberra each year from 1913 to 2024, with moving averages and 30-year period averages."}
+
+Canberra is known for its frosty winter mornings. Using more than a century of daily records, this graph asks whether that is changing.
+
+The data are the Bureau of Meteorology's ACORN-SAT v2.6 homogenised series for Canberra (site 070351), which joins earlier Canberra sites and adjusts for station moves and equipment changes. For each year from 1913 to 2024, I counted frost days (minimum below 0°C) and hot days (maximum at least 35°C). Years with fewer than 330 valid days were excluded (1913, 1921–1925).
+
+In the mirrored design, hot days rise above zero in red and frost days are drawn downward in blue, on the same scale. Bars show single years; solid lines show an 11-year centred moving average, drawn only where all 11 years exist; dashed lines compare the same two 30-year periods for both measures.
+
+Frost days fell from an average of 86 per year in 1940–1969 to 63 in 1995–2024, while hot days more than doubled, from 2.8 to 6.7. The record was 27 hot days in 2019.
+
+To test these trends, I fitted a Poisson log-linear regression of each annual count on year, with log(valid days) as an offset for missing readings. The deviance goodness-of-fit test indicated overdispersion, so I used quasi-Poisson standard errors. Frost days declined by 4.3% per decade (95% CI 3.3–5.3%) and hot days increased by 10.8% per decade (95% CI 4.2–17.8%), both p < 0.01. Hot-day residuals showed some positive lag-1 correlation (r = 0.27), so that interval should be interpreted cautiously.
+
+Canberra's climate is shifting at both ends: freezing mornings are becoming rarer, while extremely hot days are becoming more common.

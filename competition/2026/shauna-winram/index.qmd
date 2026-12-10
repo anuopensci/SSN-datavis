@@ -1,0 +1,22 @@
+---
+title: "What aspects of consciousness are significantly associated with the beliefs that participants experience during psychosis?"
+date: "2026-12-07"
+author: Shauna Winram
+image: odds_ratio_heatmap.png
+categories:
+ - "2026"
+---
+
+![**Diagram One:** Odds ratios in a heat map where odds ratios are logged on a red-white-blue scale where blue is for log(OR) \< 0, through to red is for log(OR) \> 0.](odds_ratio_heatmap.png)
+
+This study investigated the associations between 13 domains of consciousness and 20 beliefs that participants experienced during psychosis. Sixty-four participants completed an online survey. These participants had experienced at least one psychotic episode and were not currently in hospital, or experiencing significant distress, or psychotic symptoms. The survey contained two parts. Part one measured 13 ways that consciousness can vary. Participants’ answers reflected how these domains during psychosis differed to their normal experience. Part Two contained 20 questions that explored what beliefs participants experienced during psychosis. It was hypothesised that there would be associations between the experience of domains and beliefs during psychosis. **Diagram One** is an odds ratio heat map that shows 260 instances of binary logistic regressions performed with R software (RStudio version 2024.12.1). This was conducted to determine the associations between domains and beliefs.[^1] The findings show 37 significant results. There were 13 beliefs that had significant associations with some domains. One belief that represented guilt was associated with eight domains.
+
+The following example illustrates the relationship between a belief and domain:
+
+**Belief:** Question 68 - *Did you have the feeling that others may want to harm you, were watching you, were unfaithful, or were conspiring against you?*
+
+**Domain:** A one-unit increase in scores for ***decision making*** is associated with a 40% decline in the odds of endorsing this belief.
+
+This work is significant because it demonstrates the relationship between conscious experience and delusions during psychosis.
+
+[^1]: The belief questions are numbered from Q63 to Q82.

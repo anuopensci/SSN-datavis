@@ -1,0 +1,14 @@
+---
+title: Entry by Guy Archibald
+date: "2026-12-07"
+author: Guy Archibald
+image: Figure_5.png
+categories:
+ - "2026"
+---
+
+![](Figure_5.png){fig-alt="Forest plot of standardised mean differences in foveal avascular zone area between people with diabetes without retinopathy and healthy controls, across 26 studies, with a pooled random-effects estimate of 0.25."}
+
+The retina is a layer of tissue found at the back of the eyeball (internally) which is responsible for transduction of light waves into brain signals (action potentials) that enable vision. The cornea, and lens at the front of the eye focus light on a specific region of the retina called the fovea. Despite representing \<1% of the retina, the fovea commands 50% of the processing in the visual cortex. To achieve this extraordinary visual acuity, the fovea is devoid of blood vessels (avascular) to ensure uninterrupted passage of light from the lens to cone cells. For people with diabetes mellitus, there is a risk of developing complications, like diabetic retinopathy (DR), from chronic exposure to high blood glucose levels. While DR is initially observed as spot bleeds or fatty exudates on the retina, eventually abnormal blood vessels will form in places which disrupt light significantly, and lead to visual impairment. Once these signs are present, damage to the retinal tissue is irreversible. This figure is a forest plot\* from a meta-analysis, which shows the standardised mean difference of the area of the foveal avascular zone (FAZ) between people with diabetes mellitus without DR, and healthy people. Our scoping review postulates that novel eye imaging modalities, like Optical Coherence Tomography Angiography (OCTA) used to quantify the FAZ area here, can detect subtle changes in structure/function which precede DR in people with diabetes. If complications of diabetes can be identified before irreversible damage has occurred, there may be an opportunity for new therapeutic prevention strategies. The pooled effect diamond (weighted by number of eyes in the study) shows a modest effect size of 0.25, suggesting that people with diabetes, despite an absence of retinopathy, have an enlarged FAZ area compared to age-matched healthy controls.
+
+\**which should be known more widely by its better name the ‘blobbogram’*

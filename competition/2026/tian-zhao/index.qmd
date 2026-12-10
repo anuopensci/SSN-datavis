@@ -1,0 +1,18 @@
+---
+title: Entry by Tian Zhao
+date: "2026-12-07"
+author: Tian Zhao
+image: preview.png
+categories:
+ - "2026"
+---
+
+![](fibonacci_duality.gif){fig-alt="Animation of Fibonacci squares with a golden spiral, showing an optimal control path moving inward and an optimal estimation path moving outward along the same spiral."}
+
+This animation shows the Fibonacci numbers from two sides of one problem. Each square is a number, and a golden spiral winds through them.
+
+Optimal control (LQR). A state starts at 144 and must reach 0 in six steps, with x(t+1) = x(t) + u(t), while minimising the total of x squared and u squared. The exact solution has states 144, 55, 21, 8, 3, 1, 0 and control moves 89, 34, 13, 5, 2, 1. Cyan squares are states, magenta squares are moves, and each state is the last one minus the move: 144 - 89 = 55. The white point moving inward is the system being steered to zero.
+
+Optimal estimation (Kalman filter). The mirror problem estimates a hidden state from noisy measurements. The final estimate is a weighted average of the data with weights 1, 3, 8, 21, 55, 144 over 233, so the newest data counts most. The cyan point travels outward along the same spiral.
+
+Control looks forward and shrinks; estimation looks back and accumulates. Same numbers, opposite directions: Kalman's duality (1960). I work on inverse optimal control, where this mirror structure matters.

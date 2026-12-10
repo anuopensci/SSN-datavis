@@ -1,0 +1,18 @@
+---
+title: When one MRI reconstruction branch fails
+date: "2026-12-07"
+author: Kyar-Hsing Ma
+image: KyarHsingMa_SSN2026dataviz_MRIFusion.png
+categories:
+ - "2026"
+---
+
+![](KyarHsingMa_SSN2026dataviz_MRIFusion.png){fig-alt="Two panels comparing mean peak signal-to-noise ratio of MRI reconstruction outputs for proton-density and fat-suppressed images under four sampling conditions, with bands of plus or minus one standard deviation."}
+
+Accelerated MRI collects fewer measurements to shorten scan times, leaving missing information that must be reconstructed. My thesis investigates D3MRI, a dual-domain diffusion method for reconstructing knee MRI using the public fastMRI dataset. Two models operate in parallel: one represents images directly, while the other operates in k-space, MRI's frequency representation. After exchanging information during reconstruction, their outputs are combined by FusionNet, which predicts a residual correction to the image-branch output using both branches.
+
+The figure evaluates the additional benefit of learned fusion after cross-domain information exchange, with separate panels for proton-density (PD) and fat-suppressed proton-density (PDFS) images. Colours and marker shapes distinguish random and equispaced sampling at fourfold and eightfold acceleration. Points show mean volume-level peak signal-to-noise ratio (PSNR), measuring agreement with fully sampled reference images; higher values indicate better agreement. Shaded bands show ±1 sample standard deviation across 47 test volumes per contrast and condition. These bands describe variation between volumes, not confidence in the mean. The panels use different vertical scales. Connecting lines compare outputs rather than depict processing order; dashed segments show fixed-merge performance.
+
+Across all eight acquisition conditions, learned fusion achieves higher mean PSNR than both integrated branches and fixed merging. Beyond these consistent gains, the blue PDFS curve highlights recovery when branch reliability deteriorates. The k-space branch becomes severely degraded, compromising fixed merging; from the same branch inputs, D3MRI achieves 34.32 dB compared with 8.58 dB for fixed merging.
+
+Trustworthiness requires looking beyond the final average. Strong overall performance can conceal unstable intermediate predictions and condition-specific failures. By showing branch outputs, condition-specific means and variation across volumes, this figure makes both improvement and instability visible. The statistical lesson is to assess performance alongside variability and failure behaviour, with conclusions limited to the conditions tested.

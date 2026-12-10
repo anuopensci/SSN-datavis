@@ -1,0 +1,18 @@
+---
+title: Entry by Lauren McFarlane
+date: "2026-12-07"
+author: Lauren McFarlane
+image: radar_immediate_family.png
+categories:
+ - "2026"
+---
+
+![](radar_immediate_family.png){fig-alt="Radar diagram of the percentage of study children who did each of 14 activities in the past week with their mother, father, brother and sister."}
+
+It is widely accepted in anthropology that the help of extended family members is an integral part of raising human children. However, there is a notable dearth of academic studies which detail the *how* of this help – which activities are being done with children and who is doing these activities. One of my doctoral research’s main contributions is exploring family help using direct measures of care, taken from Waves 1-6 of the Longitudinal Study of Indigenous Children (LSIC).
+
+This duo of radar diagrams presents two direct measures of family help with raising children: family members participating in activities with children; and the activities they do together. The diagrams illustrate the average percentage of study children who participated in each activity with each family member in the past week. By plotting each family member and activity separately, this visualisation enables a more nuanced understanding of both who helps and how they help.
+
+Activities have been plotted in similar clusters, with domestic, play-based, and talk-based activities placed alongside one another, allowing readers to easily identify when relatives cluster around similar activities. For example, children are more likely to do domestic activities with their mothers and grandmothers, and play-based activities with their siblings and cousins. It also allows readers to perceive whether activities are focal points for multiple family members, like ‘Have dinner together as a family’ and ‘Music & dance’, or more specialised, like ‘Tell an oral story’ for grandparents. The shared scale of the radar diagrams also allows readers to easily understand the relative intensity of help, with mothers clearly participating in activities at higher frequencies than others.
+
+By making the breadth and variability of family help visible, this visualisation illustrates how the study children are embedded in active networks of engaged carers, participating in the activities of life with them.
