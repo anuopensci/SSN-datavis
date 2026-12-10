@@ -6,6 +6,10 @@ language:
   title-block-published: "Last updated"
 html-math-method: plain
 listing:
+  - id: c2026
+    contents: "competition/2026/*/index.qmd"
+    type: custom
+    template: assets/entry-grid.ejs
   - id: c2025
     contents: "competition/2025/*/index.qmd"
     type: custom
@@ -22,6 +26,10 @@ listing:
 ## 2026 Competition
 
 {{< include competition/2026/_details.qmd >}}
+
+::: {#c2026}
+
+:::
 
 ## 2025 Competition
 
